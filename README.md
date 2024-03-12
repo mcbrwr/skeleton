@@ -1,4 +1,4 @@
-# Skeleton
+# 🦴 Skeleton
 
 Use skeleton files for components to provide a consistent architecture.
 
