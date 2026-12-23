@@ -9,8 +9,7 @@
   "bin": {
     "skeleton": "./bin/index.js"
   },
-  "devDependencies": {
-    "handlebars": "^4.7.7",
-    "recursive-copy": "^2.0.14"
+  "dependencies": {
+    "handlebars": "^4.7.10"
   }
 }
